@@ -45,6 +45,7 @@ As the **Co-Founder of [QudSystem](https://qud-systm.netlify.app/) and QudSchool
 - **[AgentTracer](https://github.com/MotifTechnologies/AgentTracer)** — added behaviour tests for the soffice document-conversion server ([#99](https://github.com/MotifTechnologies/AgentTracer/pull/99))
 - **[Nauro](https://github.com/Nauro-AI/nauro)** — `nauro adopt` now notes when run from a git subdirectory (merged, [#761](https://github.com/Nauro-AI/nauro/pull/761))
 - **[Nauro](https://github.com/Nauro-AI/nauro)** — `nauro projects rm` fails before prompting on an unknown id (merged, [#762](https://github.com/Nauro-AI/nauro/pull/762))
+- **[Nauro](https://github.com/Nauro-AI/nauro)** — project names are stripped so `init`/`adopt` records agree (merged, [#776](https://github.com/Nauro-AI/nauro/pull/776))
 
 ---
 
