@@ -47,7 +47,9 @@ As the **Co-Founder of [QudSystem](https://qud-systm.netlify.app/) and QudSchool
 - **[Nauro](https://github.com/Nauro-AI/nauro)** — `nauro projects rm` fails before prompting on an unknown id (merged, [#762](https://github.com/Nauro-AI/nauro/pull/762))
 - **[Nauro](https://github.com/Nauro-AI/nauro)** — project names are stripped so `init`/`adopt` records agree (merged, [#776](https://github.com/Nauro-AI/nauro/pull/776))
 - **[Nauro](https://github.com/Nauro-AI/nauro)** — fixed two tests that failed from a checkout path containing a space (merged, [#779](https://github.com/Nauro-AI/nauro/pull/779))
+- **[Nauro](https://github.com/Nauro-AI/nauro)** — `nauro import --adr` names the files that were not valid UTF-8 (merged, [#794](https://github.com/Nauro-AI/nauro/pull/794))
 - **[Homeframe](https://github.com/homeframe/homeframe)** — Arabic translation of the screens, the project's first community translation (landed with co-author credit, [#35](https://github.com/homeframe/homeframe/pull/35))
+- **[Homeframe](https://github.com/homeframe/homeframe)** — Arabic for 50 more screen messages, so Arabic has every English message (landed with co-author credit, [#61](https://github.com/homeframe/homeframe/pull/61))
 
 ---
 
